@@ -1,0 +1,23 @@
+{
+  "development": {
+    "username": "root",
+    "password": "Amr12325410",
+    "database": "al_amal_pharmacy",
+    "host": "127.0.0.1",
+    "dialect": "mysql"
+  },
+  "test": {
+    "username": "root",
+    "password": "Amr12325410",
+    "database": "al_amal_pharmacy",
+    "host": "127.0.0.1",
+    "dialect": "mysql"
+  },
+  "production": {
+    "username": "root",
+    "password": "Amr12325410",
+    "database": "al_amal_pharmacy",
+    "host": "127.0.0.1",
+    "dialect": "mysql"
+  }
+}
