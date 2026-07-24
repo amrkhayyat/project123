@@ -1,0 +1,128 @@
+.products-banner {
+    background: linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.35)),
+                url("../image/pharmacy.jpg");
+    background-size: cover;
+    background-position: center;
+    min-height: 350px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.banner-title {
+    font-size: 52px;
+    font-weight: 700;
+    color: #fff;
+}
+
+.banner-description {
+    color: rgba(255,255,255,.9);
+    font-size: 20px;
+    margin: 15px 0 35px;
+}
+
+.banner-search {
+    max-width: 700px;
+    margin: auto;
+}
+
+.banner-search .input-group {
+    border-radius: 50px;
+    overflow: hidden;
+    box-shadow: 0 15px 35px rgba(0,0,0,.15);
+}
+
+.banner-search .input-group-text {
+    background: #fff;
+    border: none;
+}
+
+.banner-search .form-control {
+    border: none;
+    height: 58px;
+}
+
+.banner-search .form-control:focus {
+    box-shadow: none;
+}
+
+.banner-search .btn {
+    border-radius: 0;
+    padding: 0 30px;
+}
+.product-card{
+    border:none;
+    border-radius:20px;
+    overflow:hidden;
+    transition:.3s;
+    box-shadow:0 8px 25px rgba(0,0,0,.08);
+}
+
+.product-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 15px 35px rgba(0,0,0,.12);
+}
+
+.product-image{
+    height:220px;
+    object-fit:contain;
+    padding:25px;
+    background:#fff;
+}
+
+.product-title{
+    font-size:18px;
+    font-weight:600;
+}
+
+.product-price{
+    color:#0d6efd;
+    font-size:22px;
+    font-weight:700;
+}
+
+.add-cart-btn{
+    width:100%;
+    border-radius:50px;
+    height:46px;
+}
+
+.wishlist-btn{
+    position:absolute;
+    top:18px;
+    right:18px;
+    width:42px;
+    height:42px;
+    border-radius:50%;
+    background:#fff;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.wishlist-btn:hover{
+    background:#0d6efd;
+    color:#fff;
+}
+.filters{
+    background:#fff;
+    border-radius:20px;
+    padding:25px;
+    box-shadow:0 8px 25px rgba(0,0,0,.08);
+    margin-bottom:40px;
+}
+
+.form-control,
+.form-select{
+    height:52px;
+    border-radius:14px;
+}
+
+.form-control:focus,
+.form-select:focus{
+    box-shadow:none;
+    border-color:#0d6efd;
+} 
